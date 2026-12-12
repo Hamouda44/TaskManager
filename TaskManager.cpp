@@ -11,4 +11,9 @@ void ShowTasks()
 void AddTask() 
 { 
     cout << "Task Added successfully." << endl;
+} 
+
+void DeleteTask()
+{ 
+    cout << "Task Deleted successfully." << endl;
 }
