@@ -1,5 +1,6 @@
 #include <iostream>
 #include "TaskManager.h"
+#include "TaskManager.cpp"
 
 using namespace std;
 
@@ -12,6 +13,7 @@ int main()
     ShowTasks();
     AddTask();
     EditTask();
+    DeleteTask();
 
     return 0;
 } 
