@@ -1,3 +1,4 @@
 #pragma once
 
-void ShowTasks();
+void ShowTasks(); 
+void AddTask();
